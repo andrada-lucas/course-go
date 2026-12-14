@@ -16,7 +16,7 @@ Thumbs.db
 .classpath
 .settings/
 
-# Go binaries and build artifacts
+# Go binaries, modules build artifacts and caches
 bin/
 *.class
 *.exe
@@ -26,3 +26,5 @@ bin/
 *.dylib
 *.test
 *.out
+goworkspace/pkg/
+goworkspace/sumdb/
