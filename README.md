@@ -90,9 +90,5 @@ wg.Wait()
 
 ## 👤 Author
 
-**Lucas Andrada**
-- GitHub: [@andrada-lucas](https://github.com/andrada-lucas)
-- Portfolio / Professional Profile
-
----
-*Feel free to star ⭐ this repository if you find it useful or inspiring for learning Go!*
+Developed by **Lucas Andrada**  
+GitHub: [@andrada-lucas](https://github.com/andrada-lucas)
